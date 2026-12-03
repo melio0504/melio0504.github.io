@@ -228,25 +228,6 @@
     "link": "https://www.romelioteodoro.dev/memory-card-game/"
   },
   {
-    "image": "shopping_cart.webp",
-    "title": "Shopping Cart",
-    "description": "A React-based shopping cart application featuring product browsing, cart management, and dynamic item quantity updates using React Router and state management.",
-    "technologies": [
-      "React",
-      "React Router",
-      "Testing Library",
-      "Vite",
-      "Vitest",
-      "ESLint",
-      "Prettier",
-      "HTML5",
-      "CSS3",
-      "Git",
-      "GitHub"
-    ],
-    "link": "https://shopping-cart-two-navy.vercel.app/"
-  },
-  {
     "image": "inventory_app.webp",
     "title": "Inventory Management",
     "description": "An inventory management app for imaginary Kalachuchi Pet Supplies using Express, EJS, SCSS, and PostgreSQL.",
